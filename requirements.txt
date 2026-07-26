@@ -1,0 +1,11 @@
+pdfplumber
+pymupdf
+qdrant-client
+google-genai
+openai
+langgraph
+fastapi
+uvicorn
+tqdm
+python-dotenv
+jupyter
