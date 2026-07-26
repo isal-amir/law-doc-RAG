@@ -154,7 +154,7 @@ instructions are more prone to formatting drift than a schema-constrained decode
 ├── parse_and_index.py    # Batch ingestion: PDF folder -> Qdrant, single run
 ├── rag_pipeline.py        # Core retrieve/synthesize/validate graph, shared by CLI and API
 ├── inference.py           # Standalone CLI, supports single query or --benchmark mode
-├── api.py                 # FastAPI local server exposing /query and /health
+├── api.py                 # FastAPI local server exposing /query and /health 
 ├── requirements.txt
 ├── .env          
 └── data/pdfs/              # Place the 7 source PDF files here
